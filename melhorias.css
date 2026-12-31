@@ -1,0 +1,9 @@
+button{min-height:44px}
+.orador-card{border-radius:14px;box-shadow:0 2px 8px #0002}
+.sec{grid-column:1/-1;margin:12px 0 0;font-size:1.05rem;border-bottom:2px solid var(--azul)}
+#proximo{background:var(--cartao);border-left:6px solid var(--azul);border-radius:12px;padding:14px;margin:12px 0}
+#proximo a{display:inline-block;margin-top:8px;font-weight:700}
+#filtroMes{margin:8px 0}
+#btnEscuro{position:fixed;right:12px;bottom:12px;z-index:50;border-radius:30px;padding:0 16px}
+html.escuro{filter:invert(.92) hue-rotate(180deg);background:#fff}
+html.escuro img{filter:invert(1) hue-rotate(180deg)}
